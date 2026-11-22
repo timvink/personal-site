@@ -65,7 +65,7 @@
   flex-shrink: 0;
 }
 
-/* Subscribe box on blog page */
+/* Newsletter signup box (overrides/partials/newsletter-form.html) */
 .subscribe-box {
   border: 1px solid var(--md-default-fg-color--lightest);
   border-radius: 0.5rem;
@@ -109,4 +109,18 @@
   font-size: 0.85rem !important;
   padding: 0.4rem 1rem !important;
   border-radius: 0.25rem !important;
+}
+.subscribe-box .subscribe-note {
+  margin: 0.4rem 0 0;
+  font-size: 0.7rem;
+  color: var(--md-default-fg-color--light);
+}
+
+/* Honeypot: hidden from people, filled in by naive bots */
+.subscribe-hp {
+  position: absolute;
+  left: -5000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
 }
