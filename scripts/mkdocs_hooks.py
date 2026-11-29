@@ -1,3 +1,12 @@
+show_drafts = False
+
+
+def on_startup(command, **kwargs):
+    """
+    Show drafts on the homepage during `mkdocs serve`, like the blog plugin does.
+    """
+    global show_drafts
+    show_drafts = command == "serve"
 
 
 def on_page_context(context, **kwargs):
@@ -6,6 +15,5 @@ def on_page_context(context, **kwargs):
     """
     context['blog_pages'] = []
     for page in context['pages']:
-        if page.page.meta.get('template') == "blog-post.html" and not page.page.meta.get('draft'):
+        if page.page.meta.get('template') == "blog-post.html" and (show_drafts or not page.page.meta.get('draft')):
             context['blog_pages'].append(page.page)
-
