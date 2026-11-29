@@ -13,9 +13,11 @@ dependencies = [
     "pandas>=2.2.3",
 ]
 
-[tool.uv]
-exclude-newer = "24 hours"
-dev-dependencies = [
+[dependency-groups]
+dev = [
     "ipykernel>=6.29.5",
     "marimo>=0.23.9",
 ]
+
+[tool.uv]
+exclude-newer = "24 hours"
