@@ -50,7 +50,9 @@ plugins:
       blog_toc: true
       post_url_format: "{slug}"
       post_excerpt: required
-  - social
+  # Social cards need the Cairo system library, which CI installs; skip them locally.
+  - social:
+      enabled: !ENV [CI, false]
   - tags
   - charts
   - glightbox
