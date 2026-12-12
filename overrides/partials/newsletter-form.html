@@ -1,0 +1,16 @@
+<!-- Newsletter signup. Single source: included by overrides/*.html and, via pymdownx.snippets, by docs/blog/index.md, so keep it plain HTML (no Jinja). Endpoint: https://subscribe.timvink.nl (homelab repo, newsletter/function). -->
+<div class="subscribe-box" id="subscribe">
+  <form action="https://subscribe.timvink.nl/subscribe" method="post">
+    <div class="subscribe-form-row">
+      <span class="subscribe-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6m-2 0-8 5-8-5h16m0 12H4V8l8 5 8-5v10Z"/></svg></span>
+      <input type="email" name="email" class="subscribe-email" required maxlength="254" autocomplete="email" placeholder="your@email.com" aria-label="Email address">
+      <input type="submit" class="subscribe-button md-button md-button--primary" value="Subscribe">
+    </div>
+    <div class="subscribe-hp" aria-hidden="true">
+      <input type="text" name="website" tabindex="-1" autocomplete="off" value="">
+    </div>
+    <altcha-widget challenge="https://subscribe.timvink.nl/challenge" auto="onsubmit" display="floating"></altcha-widget>
+    <p class="subscribe-note">Get an email when I publish a new post. Your email address is processed in the EU (Scaleway in Paris, Amazon SES in Frankfurt) and stored on my own server, only to email you new posts. Every email has an unsubscribe link.</p>
+  </form>
+</div>
+<script type="module" src="/assets/js/altcha-3.7.0.min.js"></script>
