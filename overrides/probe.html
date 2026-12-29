@@ -1,0 +1,5 @@
+<html><body>
+NAV:{% for item in nav %}[{{ item.title }}|{{ item.url }}|{{ item.children | length if item.children else 0 }}]{% for c in (item.children or []) %}<{{ c.title }}|{{ c.url }}>{% endfor %}{% endfor %}
+PAGES:{{ pages | length if pages is defined else "undef" }}
+KEYS:{% for k in page %}{{ k }},{% endfor %}
+</body></html>

@@ -1,0 +1,98 @@
+[project]
+site_name = "~/timvink/"
+site_url = "https://timvink.nl"
+site_description = "Personal site and blog of Tim Vink"
+site_author = "Tim Vink"
+copyright = 'Tim Vink · <a href="https://www.gethumandesign.com/support/">Vink Data en AI B.V.</a>, KvK 97053449 · Brands: <a href="https://www.gethumandesign.com">gethumandesign.com</a>'
+
+nav = [
+  { "Home" = "index.md" },
+  { "Blog" = ["blog/index.md"] },
+  { "About" = "about.md" },
+]
+
+extra_css = [
+  "assets/stylesheets/extra.css",
+  "assets/stylesheets/keyboard-demo.css",
+]
+extra_javascript = [
+  "assets/js/mathjax.js",
+  "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js",
+  "https://cdn.jsdelivr.net/npm/vega@5",
+  "https://cdn.jsdelivr.net/npm/vega-lite@5",
+  "https://cdn.jsdelivr.net/npm/vega-embed@6",
+  "assets/js/vegalite.js",
+]
+
+[project.theme]
+custom_dir = "overrides"
+favicon = "assets/images/favicon.svg"
+features = ["navigation.tabs"]
+
+[project.theme.icon]
+logo = "material/bird"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "black"
+accent = "light blue"
+toggle.icon = "material/brightness-7"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "black"
+accent = "light blue"
+toggle.icon = "material/brightness-4"
+toggle.name = "Switch to light mode"
+
+[project.extra]
+generator = false
+analytics = { provider = "google", property = "G-2CM8V82P6Z" }
+
+# Post URLs are /blog/<slug>/. Never change post_url_format, a post's slug or a
+# redirect: inbound links depend on them (scripts/url_manifest.py guards this).
+[[project.plugins]]
+search = {}
+
+[[project.plugins]]
+blog = { blog_toc = true, post_url_format = "{slug}", post_excerpt = "required" }
+
+[[project.plugins]]
+social = {}
+
+[[project.plugins]]
+tags = {}
+
+[[project.plugins]]
+glightbox = {}
+
+# Feed items take their date from the post's `date`, as the MkDocs feed did,
+# so subscribers never see old posts again as new.
+[[project.plugins]]
+rss.match_path = "blog/posts/.*"
+rss.date_from_meta = { as_creation = "date", datetime_format = "%Y-%m-%d %H:%M:%S" }
+rss.categories = ["categories", "tags"]
+
+# The site's original post URLs, from before the blog moved to /blog/.
+[[project.plugins]]
+redirects.redirect_maps = { "google-cloud-functions.md" = "blog/posts/2019-01-11-google-cloud-functions.md", "closest-coordinates.md" = "blog/posts/2019-02-18-closest-coordinates.md", "central-limit-theorem.md" = "blog/posts/2019-05-16-central-limit-theorem.md", "streamlit-threshold-app.md" = "blog/posts/2020-07-17-streamlit-threshold-app.md", "mkdocs-for-tech-doc.md" = "blog/posts/2020-09-15-mkdocs-for-tech-doc.md", "introducing-skorecard.md" = "blog/posts/2021-12-24-introducing-skorecard.md", "reproducible-reports-with-mkdocs.md" = "blog/posts/2022-01-05-reproducible-reports-with-mkdocs.md", "post-balanced-trees.md" = "blog/posts/2022-06-15-post-balanced-trees.md", "is-xgboost-all-we-need.md" = "blog/posts/2022-09-19-is-xgboost-all-we-need.md", "databricks-query-speed.md" = "blog/posts/2022-12-18-databricks-query-speed.md" }
+
+[project.markdown_extensions]
+abbr = {}
+attr_list = {}
+footnotes = {}
+md_in_html = {}
+"pymdownx.blocks.caption" = {}
+"pymdownx.highlight" = { anchor_linenums = true, line_spans = "__span", pygments_lang_class = true }
+"pymdownx.inlinehilite" = {}
+"pymdownx.keys" = {}
+"pymdownx.snippets" = {}
+"pymdownx.tabbed" = { alternate_style = true }
+"pymdownx.superfences" = { custom_fences = [
+  { name = "vegalite", class = "vegalite", format = "pymdownx.superfences.fence_code_format" },
+] }
+"pymdownx.arithmatex" = { generic = true }
+"pymdownx.emoji" = { emoji_index = "zensical.extensions.emoji.twemoji", emoji_generator = "zensical.extensions.emoji.to_svg" }
