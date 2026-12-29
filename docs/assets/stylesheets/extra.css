@@ -17,36 +17,6 @@
   margin-left: 0.6rem;
 }
 
-.homepage_icon {
-    fill: #fff;
-    width: 3rem;
-    display: inline-block;
-    transition: all 0.2s ease-in-out;
-    margin-left: 1.5rem;
-    margin-right: 1.5rem;
-  }
-  
-.homepage_icon:hover {
-  fill: #ccc;
-  transform: scale(1.2);
-}
-
-@media screen and (max-width: 480px) {
-  .homepage_icon {
-    width: 1.75rem;
-    margin-left: 0.6rem;
-    margin-right: 0.6rem;
-  }
-
-  .about-photo {
-    float: none !important;
-    display: block !important;
-    margin: 0 auto !important;
-    width: 200px !important;
-  }
-}
-
-
 /* Human-written disclaimer on blog posts */
 .human-written {
   display: flex;

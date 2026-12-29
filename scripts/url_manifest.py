@@ -19,7 +19,8 @@ MANIFEST = Path(__file__).with_name("url_manifest.json")
 # Theme assets carry content hashes and change on every theme release; they are not inbound link targets.
 IGNORED = re.compile(r"^(assets/(javascripts|stylesheets|images/social)/|search|redirect\.json|rss\.xsl|tags\.json|sitemap\.xml\.gz|js/)")
 REDIRECT = re.compile(r'<meta http-equiv="refresh" content="0; url=([^"]+)"')
-HEADING_ID = re.compile(r'<h[1-6][^>]*\bid="([^"]+)"')
+# Inbound links can point at any heading, or at a section that takes over a heading's id.
+HEADING_ID = re.compile(r'<(?:h[1-6]|section)[^>]*\bid="([^"]+)"')
 CANONICAL = re.compile(r'<link rel="canonical" href="([^"]+)"')
 
 
@@ -38,7 +39,7 @@ def scan(site: Path) -> dict:
             continue
         if m := CANONICAL.search(html):
             canonical[rel] = m.group(1)
-        if rel.startswith("blog/") and not rel.startswith(("blog/archive/", "blog/page/", "blog/category/")):
+        if not rel.startswith(("blog/archive/", "blog/page/", "blog/category/", "404")):
             ids = sorted(set(HEADING_ID.findall(html)) - {"__comments"})
             if ids:
                 anchors[rel] = ids
@@ -84,7 +85,7 @@ def main() -> int:
     errors = check(old, new)
     for e in errors:
         print(f"ERROR {e}")
-    print(f"{len(old['files'])} files, {len(old['anchors'])} posts checked: {len(errors)} errors")
+    print(f"{len(old['files'])} files, {len(old['anchors'])} pages checked: {len(errors)} errors")
     return 1 if errors else 0
 
 

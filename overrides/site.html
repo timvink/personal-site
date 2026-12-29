@@ -1,0 +1,52 @@
+{#- Standalone layout for the hand-written pages (home, about): plain HTML, no theme.
+    The page body is the HTML in the page's .md file. Blog posts keep the Zensical theme. -#}
+{%- set description = page.meta.description or config.site_description -%}
+{#- The social plugin adds the Open Graph tags and card image. -#}
+{%- set slug = "index" if page.url == "" else page.url | trim("/") -%}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.meta.title or page.title }}</title>
+  <meta name="description" content="{{ description }}">
+  <meta name="author" content="{{ config.site_author }}">
+  <link rel="canonical" href="{{ page.canonical_url }}">
+  <link rel="icon" href="/assets/images/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="{{ config.site_name }}" href="/feed_rss_created.xml">
+  <meta name="color-scheme" content="dark light">
+  <link rel="stylesheet" href="/assets/site/site.css">
+  <script type="application/ld+json">{{ {
+    "@context": "https://schema.org",
+    "@graph": [
+      {"@type": "WebSite", "@id": config.site_url ~ "#website", "name": config.site_name, "url": config.site_url,
+       "description": config.site_description, "author": {"@id": config.site_url ~ "#person"}},
+      {"@type": "Person", "@id": config.site_url ~ "#person", "name": config.site_author, "url": config.site_url ~ "about/",
+       "sameAs": ["https://github.com/timvink", "https://nl.linkedin.com/in/timvink", "https://x.com/timvink"]}
+    ]
+  } | tojson }}</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ config.extra.analytics.property }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "{{ config.extra.analytics.property }}");
+  </script>
+</head>
+<body class="page-{{ slug }}">
+  <header class="site-header">
+    <a class="site-name" href="/">~/timvink/</a>
+    <nav>
+      <a href="/blog/">Blog</a>
+      <a href="/about/"{% if slug == "about" %} aria-current="page"{% endif %}>About</a>
+      <a href="/feed_rss_created.xml" title="RSS feed">RSS</a>
+    </nav>
+  </header>
+  <main>
+    {{ page.content }}
+  </main>
+  <footer class="site-footer">
+    <p>{{ config.copyright }} · <a href="/privacy/">Privacy</a></p>
+  </footer>
+</body>
+</html>

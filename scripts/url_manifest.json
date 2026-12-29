@@ -459,6 +459,13 @@
   "https://timvink.nl/privacy/"
  ],
  "anchors": {
+  "about/index.html": [
+   "about",
+   "documentation-related",
+   "machine-learning",
+   "open-source-projects",
+   "tooling"
+  ],
   "blog/benchmarking-sklearn-python/index.html": [
    "benchmarking-scikit-learn-across-python-versions-using-uv",
    "conclusions",
@@ -671,6 +678,10 @@
    "new-business-opportunities",
    "the-economics-are-changing",
    "thinking-big"
+  ],
+  "privacy/index.html": [
+   "msgvault-gmail",
+   "privacy"
   ]
  },
  "feed": {
