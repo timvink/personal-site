@@ -9,7 +9,7 @@
   --fg-muted: #9a978f;
   --line: #26272c;
   --accent: #ff9466;
-  --mono: ui-monospace, "JetBrains Mono", SFMono-Regular, Menlo, monospace;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --width: 62rem;
 }
@@ -40,6 +40,8 @@ html { scrollbar-gutter: stable; } /* as the blog theme does, so the header does
   position: relative;
   z-index: 2;
   font: 15px/1.6 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   box-shadow: none; /* the theme's script adds md-header--shadow */
 }
 .site-header a { text-decoration: none; }
