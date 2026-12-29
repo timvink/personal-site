@@ -65,6 +65,11 @@ description: Tim Vink writes about machine learning, AI and the tools he builds.
       <h3>tools.timvink.nl</h3>
       <p>A collection of small, standalone HTML tools.</p>
     </a>
+    <a class="card" href="https://whitepill.nl">
+      <span class="tag">AI</span>
+      <h3>whitepill.nl</h3>
+      <p>The full power of AI for small companies with ambition.</p>
+    </a>
     <a class="card" href="https://www.gethumandesign.com">
       <span class="tag">Product</span>
       <h3>gethumandesign.com</h3>

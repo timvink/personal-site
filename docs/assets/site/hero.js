@@ -27,7 +27,10 @@ geometry.setAttribute("position", new THREE.BufferAttribute(positions, 3));
 geometry.setAttribute("size", new THREE.BufferAttribute(sizes, 1));
 
 const material = new THREE.ShaderMaterial({
-  uniforms: { color: { value: new THREE.Color(light ? 0x0a6dc2 : 0xaaccff) } },
+  uniforms: {
+    color: { value: new THREE.Color(light ? 0xe8743f : 0xffb38a) },
+    strength: { value: light ? 0.35 : 0.8 }, // embers on paper need a lighter touch than on ink
+  },
   vertexShader: `
     attribute float size;
     varying float vOpacity;
@@ -39,11 +42,12 @@ const material = new THREE.ShaderMaterial({
     }`,
   fragmentShader: `
     uniform vec3 color;
+    uniform float strength;
     varying float vOpacity;
     void main() {
       float r = distance(gl_PointCoord, vec2(0.5));
       if (r > 0.5) discard;
-      gl_FragColor = vec4(color, pow(1.0 - r * 2.0, 1.5) * vOpacity * 0.8);
+      gl_FragColor = vec4(color, pow(1.0 - r * 2.0, 1.5) * vOpacity * strength);
     }`,
   transparent: true,
   depthWrite: false,

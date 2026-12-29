@@ -39,7 +39,6 @@
     <nav>
       <a href="/blog/">Blog</a>
       <a href="/about/"{% if slug == "about" %} aria-current="page"{% endif %}>About</a>
-      <a href="/feed_rss_created.xml" title="RSS feed">RSS</a>
     </nav>
   </header>
   <main>
@@ -47,6 +46,7 @@
   </main>
   <footer class="site-footer">
     <p>{{ config.copyright }} · <a href="/privacy/">Privacy</a></p>
+    <p><a class="rss-link" href="/feed_rss_created.xml"><svg class="icon"><use href="/assets/site/icons.svg#rss"/></svg>RSS feed</a></p>
   </footer>
 </body>
 </html>

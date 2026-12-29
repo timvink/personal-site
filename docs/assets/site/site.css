@@ -1,12 +1,13 @@
 /* Hand-written pages (overrides/site.html): home and about. Blog posts use the Zensical theme. */
 
 :root {
-  --bg: #0b0c0f;
-  --bg-raised: #14161b;
-  --fg: #e8e9ec;
-  --fg-muted: #9a9ea8;
-  --line: #262931;
-  --accent: #7cc4ff;
+  /* Warm paper and ink, with an ember accent. Keep in step with assets/stylesheets/extra.css. */
+  --bg: #101114;
+  --bg-raised: #17181c;
+  --fg: #ecebe6;
+  --fg-muted: #9a978f;
+  --line: #26272c;
+  --accent: #ff9466;
   --mono: ui-monospace, "JetBrains Mono", SFMono-Regular, Menlo, monospace;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --width: 62rem;
@@ -14,12 +15,12 @@
 
 @media (prefers-color-scheme: light) {
   :root {
-    --bg: #fbfbfa;
-    --bg-raised: #ffffff;
-    --fg: #16181d;
-    --fg-muted: #5d626d;
-    --line: #e3e4e8;
-    --accent: #0a6dc2;
+    --bg: #f8f6f1;
+    --bg-raised: #fffdf8;
+    --fg: #1b1a17;
+    --fg-muted: #6b675e;
+    --line: #e5e1d8;
+    --accent: #c2410c;
   }
 }
 
@@ -69,6 +70,7 @@ main, .site-header, .site-footer {
   font-size: 0.8rem;
 }
 .site-footer a { color: inherit; text-decoration: underline; }
+.site-footer .rss-link { display: inline-flex; align-items: center; gap: 0.3rem; }
 
 /* Sections */
 
@@ -189,7 +191,7 @@ a.card:hover { border-color: var(--accent); text-decoration: none; transform: tr
   padding: 0.55rem 1.1rem;
   border: 0;
   border-radius: 0.4rem;
-  background: var(--fg);
+  background: var(--accent);
   color: var(--bg);
   font: inherit;
   font-size: 0.95rem;
