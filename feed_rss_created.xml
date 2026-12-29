@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>~/timvink/</title><description>Personal site and blog of Tim Vink</description><link>https://timvink.nl/</link><atom:link href="https://timvink.nl/feed_rss_created.xml" rel="self" type="application/rss+xml" /><managingEditor>Tim Vink</managingEditor><language>en</language><pubDate>Tue, 29 Dec 2026 13:31:40 +0000</pubDate><lastBuildDate>Tue, 29 Dec 2026 13:31:40 +0000</lastBuildDate><ttl>1440</ttl><generator>Zensical RSS</generator><item><title>Progress</title><author>Tim Vink</author><description>&lt;h1 id=&quot;progress&quot;&gt;Progress&lt;/h1&gt;
+&lt;p&gt;We&apos;ve seen some exciting developments in the past few weeks:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;OpenAI announced they had used their latest internal AI model, Astra, to make &lt;a href=&quot;https://openai.com/index/ten-advances-in-mathematics/&quot;&gt;ten advances in mathematics and theoretical computer science&lt;/a&gt;. Mathematician Levent Alpöge used Anthropic&apos;s Fable 5 model to find a &lt;a href=&quot;https://x.com/__alpoge__/status/2079028340955197566&quot;&gt;counterexample to the 87-year-old Jacobian Conjecture&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Intelligence is becoming much cheaper; there have been significant advances on the price-performance frontier. For example, &lt;a href=&quot;https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6/&quot;&gt;OpenAI cut prices for GPT-5.6 Luna by 80%&lt;/a&gt; and will give &lt;a href=&quot;https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/&quot;&gt;unlimited access to Luna for free users&lt;/a&gt;. I had &lt;a href=&quot;https://timvink.nl/blog/my-opus-moment/&quot;&gt;my Opus 4.5 moment&lt;/a&gt; back in November. To illustrate how big this is: looking at benchmarks, I&apos;d estimate Luna is comparable to or better than Opus 4.5, at more than 20x lower API prices. And it&apos;s not just OpenAI pushing the frontier: Chinese open-weights model &lt;a href=&quot;https://arcprize.org/results/deepseek-v4-flash-0731&quot;&gt;DeepSeek V4 Flash is doing the same&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;ARC-AGI 3 is an interactive reasoning benchmark designed to measure human-like intelligence in AI agents. Prime Intellect &lt;a href=&quot;https://x.com/PrimeIntellect/status/2085086999267144083&quot;&gt;announced surpassing the human-expert baseline&lt;/a&gt;, using an agent harness to score 95.5%.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;But technological progress is not the same as actual progress.&lt;/p&gt;</description><link>https://timvink.nl/blog/progress/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Sun, 09 Aug 2026 21:07:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/progress/</guid></item><item><title>My Malleable Dev Setup</title><author>Tim Vink</author><description>&lt;h1 id=&quot;my-malleable-dev-setup&quot;&gt;My Malleable Dev Setup&lt;/h1&gt;
+&lt;p&gt;David Heinemeier Hansson framed it eloquently: AI is making &lt;a href=&quot;https://world.hey.com/dhh/the-malleable-computer-7c187a9b&quot;&gt;computers malleable&lt;/a&gt; at a ferocious rate. &lt;em&gt;&quot;Users can make systems their own with the help of AI and be utterly delighted by the outcome.&quot;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;I finally switched my development environment from VSCode to tmux+neovim. I&apos;m utterly delighted. Let me share why.&lt;/p&gt;</description><link>https://timvink.nl/blog/malleable-dev-setup/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Sat, 06 Jun 2026 17:11:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/malleable-dev-setup/</guid></item><item><title>Thinking big</title><author>Tim Vink</author><description>&lt;h1 id=&quot;thinking-big&quot;&gt;Thinking big&lt;/h1&gt;
+&lt;p&gt;Remember February 2020, watching the covid virus spread overseas and wondering what would happen? Matt Schumer writes &lt;a href=&quot;https://shumer.dev/something-big-is-happening&quot;&gt;something big is happening&lt;/a&gt;: &lt;em&gt;&quot;I think we&apos;re in the &apos;this seems overblown&apos; phase of something much, much bigger than Covid.&quot;&lt;/em&gt; He&apos;s an AI developer and entrepreneur, talking about how shocked he is with the last few months of AI developments.&lt;/p&gt;
+&lt;p&gt;Shumer&apos;s article has been &lt;a href=&quot;https://www.businessinsider.com/gary-marcus-response-something-big-is-happening-ai-essay-shumer-2026-2&quot;&gt;criticized as alarmist&lt;/a&gt;. We don&apos;t know yet &lt;em&gt;how&lt;/em&gt; jobs will be affected. But the reality right now is: I no longer have to write code. Instead I build on a higher abstraction level, describing in plain English what I want. I wrote about the tipping point for me last November (&lt;a href=&quot;https://timvink.nl/blog/my-opus-moment/&quot;&gt;My Opus Moment&lt;/a&gt;). This new &apos;discipline&apos; of writing software is being called &lt;a href=&quot;https://simonwillison.net/tags/agentic-engineering/&quot;&gt;&apos;&lt;em&gt;agentic engineering&lt;/em&gt;&apos;&lt;/a&gt;. But it&apos;s not just software that will be affected by these new AI models. I&apos;m still recalibrating and wrapping my head around all the implications. There&apos;s more reason for hope rather than fear. This post collects some of my current thoughts.&lt;/p&gt;</description><link>https://timvink.nl/blog/thinking-big/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Sun, 15 Mar 2026 21:44:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/thinking-big/</guid></item><item><title>What you can do for European Digital Sovereignty</title><author>Tim Vink</author><description>&lt;h1 id=&quot;what-you-can-do-for-european-digital-sovereignty&quot;&gt;What you can do for European Digital Sovereignty&lt;/h1&gt;
+&lt;p&gt;We pay for insurance but hope we never need it. It&apos;s the same with digital sovereignty: we should never need it, yet we really can&apos;t go without. 
+For me, the urgency of independence from American technology really hit home in Jan 2026 when &lt;a href=&quot;https://www.dutchnews.nl/2026/01/trumps-greenland-tariffs-are-blackmail-says-dutch-minister/&quot;&gt;Trump imposed tariffs&lt;/a&gt; on the Netherlands for sending troops to Greenland to prepare an Artic NATO defense mission. America threatening to take possession of an allied, sovereign country by military force really shook Europe awake, and rightly so. Although earlier warning signs were already clearly there. Like when in May 2025 the chief prosecutor for the International Criminal Court (based in The Hague) &lt;a href=&quot;https://www.dutchnews.nl/2026/01/trumps-greenland-tariffs-are-blackmail-says-dutch-minister/&quot;&gt;lost access to his Microsoft email&lt;/a&gt; after Trump imposed sanctions. Or maybe already back in 2018 when the US CLOUD Act was enacted, that obliges US companies to provide data &lt;em&gt;&quot;in their possession, custody, or control&quot;&lt;/em&gt;, regardless of where that data is stored. So while Amazon might announce products with names like &lt;a href=&quot;https://www.aws.eu/&quot;&gt;AWS European Sovereign Cloud&lt;/a&gt;, they are not sovereign because &lt;a href=&quot;https://fabricemonnier.substack.com/p/aws-european-sovereign-cloud-marketing&quot;&gt;they do not have jurisdictional immunity&lt;/a&gt;.&lt;/p&gt;</description><link>https://timvink.nl/blog/digital-sovereignty/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Wed, 11 Feb 2026 17:44:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/digital-sovereignty/</guid></item><item><title>My Opus 4.5 Moment</title><author>Tim Vink</author><description>&lt;h1 id=&quot;my-opus-45-moment&quot;&gt;My Opus 4.5 Moment&lt;/h1&gt;
+&lt;p&gt;The &quot;ChatGPT moment&quot; was November 30, 2022, the day OpenAI &lt;a href=&quot;https://openai.com/index/chatgpt/&quot;&gt;released the first version of ChatGPT&lt;/a&gt;. It wasn&apos;t just a technological leap; it was a usability leap that took an LLM and put it behind a simple, free chat interface that &lt;a href=&quot;https://en.wikipedia.org/wiki/History_of_artificial_intelligence&quot;&gt;reached 100 million users in just two months&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;If you had asked me a year ago about LLMs for coding, I would have explained they were helpful but overhyped. They wrote some functions I would refactor, and I often got stuck in a loop of pasting error messages with &quot;fix this&quot;. But then, just 3 years after the first ChatGPT, on 30 November 2025, Anthropic &lt;a href=&quot;https://www.anthropic.com/news/claude-opus-4-5&quot;&gt;released Claude Opus 4.5&lt;/a&gt;. I realized I was wrong: I had my Opus moment.&lt;/p&gt;</description><link>https://timvink.nl/blog/my-opus-moment/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Sun, 11 Jan 2026 17:44:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/my-opus-moment/</guid></item><item><title>Introducing Alt Alpha: Explore alternative keyboard layouts</title><author>Tim Vink</author><description>&lt;h1 id=&quot;introducing-alt-alpha-explore-alternative-keyboard-layouts&quot;&gt;Introducing Alt Alpha: Explore alternative keyboard layouts&lt;/h1&gt;
+&lt;script&gt;
+/**
+ * Standalone Keyboard Visualization for Blog Post
+ * Renders a static split keyboard layout
+ */
+
+(function() {
+    // Key dimensions
+    const KEY_W = 50;
+    const KEY_H = 50;
+    const GAP = 5;
+    const KS = KEY_W + GAP;
+
+    // Columnar stagger (vertical offset for each column)
+    const STAGGER = [20, 20, 10, 0, 10, 20];
+
+    // Hand offsets
+    const LEFT_HAND_X = 50;
+    const LEFT_HAND_Y = 10;
+    const RIGHT_HAND_X = 425;
+    const RIGHT_HAND_Y = 10;
+    const THUMB_Y_OFFSET = 180;
+
+    // Home position key indices (columns 1-4 of home row)
+    const HOME_POSITIONS = [13, 14, 15, 16, 19, 20, 21, 22];
+
+    // Key positions for columnar staggered layout
+    function getKeyPositions() {
+        return [
+            // Left Hand - Top row (0-5)
+            { x: LEFT_HAND_X + KS * 0, y: LEFT_HAND_Y + KS * 0 + STAGGER[0], w: KEY_W, h: KEY_H },
+            { x: LEFT_HAND_X + KS * 1, y: LEFT_HAND_Y + KS * 0 + STAGGER[1], w: KEY_W, h: KEY_H },
+            { x: LEFT_HAND_X + KS * 2, y: LEFT_HAND_Y + KS * 0 + STAGGER[2], w: KEY_W, h: KEY_H },
+            { x: LEFT_HAND_X + KS * 3, y: LEFT_HAND_Y + KS * 0 + STAGGER[3], w: KEY_W, h: KEY_H },
+            { x: LEFT_HAND_X + KS * 4, y: LEFT_HAND_Y + KS * 0 + STAGGER[4], w: KEY_W, h: KEY_H },
+            { x: LEFT_HAND_X + KS * 5, y: LEFT_HAND_Y + KS * 0 + STAGGER[5], w: KEY_W, h: KEY_H },
+
+            // Right Hand - Top row (6-11)
+            { x: RIGHT_HAND_X + KS * 0, y: RIGHT_HAND_Y + KS * 0 + STAGGER[5], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 1, y: RIGHT_HAND_Y + KS * 0 + STAGGER[4], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 2, y: RIGHT_HAND_Y + KS * 0 + STAGGER[3], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 3, y: RIGHT_HAND_Y + KS * 0 + STAGGER[2], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 4, y: RIGHT_HAND_Y + KS * 0 + STAGGER[1], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 5, y: RIGHT_HAND_Y + KS * 0 + STAGGER[0], w: KEY_W, h: KEY_H },
+
+            // Left Hand - Home row (12-17)
+            { x: LEFT_HAND_X + KS * 0, y: LEFT_HAND_Y + KS * 1 + STAGGER[0], w: KEY_W, h: KEY_H },
+            { x: LEFT_HAND_X + KS * 1, y: LEFT_HAND_Y + KS * 1 + STAGGER[1], w: KEY_W, h: KEY_H },
+            { x: LEFT_HAND_X + KS * 2, y: LEFT_HAND_Y + KS * 1 + STAGGER[2], w: KEY_W, h: KEY_H },
+            { x: LEFT_HAND_X + KS * 3, y: LEFT_HAND_Y + KS * 1 + STAGGER[3], w: KEY_W, h: KEY_H },
+            { x: LEFT_HAND_X + KS * 4, y: LEFT_HAND_Y + KS * 1 + STAGGER[4], w: KEY_W, h: KEY_H },
+            { x: LEFT_HAND_X + KS * 5, y: LEFT_HAND_Y + KS * 1 + STAGGER[5], w: KEY_W, h: KEY_H },
+
+            // Right Hand - Home row (18-23)
+            { x: RIGHT_HAND_X + KS * 0, y: RIGHT_HAND_Y + KS * 1 + STAGGER[5], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 1, y: RIGHT_HAND_Y + KS * 1 + STAGGER[4], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 2, y: RIGHT_HAND_Y + KS * 1 + STAGGER[3], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 3, y: RIGHT_HAND_Y + KS * 1 + STAGGER[2], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 4, y: RIGHT_HAND_Y + KS * 1 + STAGGER[1], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 5, y: RIGHT_HAND_Y + KS * 1 + STAGGER[0], w: KEY_W, h: KEY_H },
+
+            // Left Hand - Bottom row (24-29)
+            { x: LEFT_HAND_X + KS * 0, y: LEFT_HAND_Y + KS * 2 + STAGGER[0], w: KEY_W, h: KEY_H },
+            { x: LEFT_HAND_X + KS * 1, y: LEFT_HAND_Y + KS * 2 + STAGGER[1], w: KEY_W, h: KEY_H },
+            { x: LEFT_HAND_X + KS * 2, y: LEFT_HAND_Y + KS * 2 + STAGGER[2], w: KEY_W, h: KEY_H },
+            { x: LEFT_HAND_X + KS * 3, y: LEFT_HAND_Y + KS * 2 + STAGGER[3], w: KEY_W, h: KEY_H },
+            { x: LEFT_HAND_X + KS * 4, y: LEFT_HAND_Y + KS * 2 + STAGGER[4], w: KEY_W, h: KEY_H },
+            { x: LEFT_HAND_X + KS * 5, y: LEFT_HAND_Y + KS * 2 + STAGGER[5], w: KEY_W, h: KEY_H },
+
+            // Right Hand - Bottom row (30-35)
+            { x: RIGHT_HAND_X + KS * 0, y: RIGHT_HAND_Y + KS * 2 + STAGGER[5], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 1, y: RIGHT_HAND_Y + KS * 2 + STAGGER[4], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 2, y: RIGHT_HAND_Y + KS * 2 + STAGGER[3], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 3, y: RIGHT_HAND_Y + KS * 2 + STAGGER[2], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 4, y: RIGHT_HAND_Y + KS * 2 + STAGGER[1], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 5, y: RIGHT_HAND_Y + KS * 2 + STAGGER[0], w: KEY_W, h: KEY_H },
+
+            // Thumbs (36-39)
+            { x: LEFT_HAND_X + KS * 4, y: LEFT_HAND_Y + THUMB_Y_OFFSET + STAGGER[4], w: KEY_W, h: KEY_H },
+            { x: LEFT_HAND_X + KS * 5, y: LEFT_HAND_Y + THUMB_Y_OFFSET + STAGGER[5], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 0, y: RIGHT_HAND_Y + THUMB_Y_OFFSET + STAGGER[5], w: KEY_W, h: KEY_H },
+            { x: RIGHT_HAND_X + KS * 1, y: RIGHT_HAND_Y + THUMB_Y_OFFSET + STAGGER[4], w: KEY_W, h: KEY_H }
+        ];
+    }
+
+    // Parse Cyanophage URL layout string to flat array
+    function parseLayoutString(layoutString) {
+        const decoded = decodeURIComponent(layoutString);
+        const flatLayout = Array(40).fill(&apos; &apos;);
+
+        // Cyanophage key mapping
+        const keyMap = [];
+
+        // Positions 0-10: row 0, cols 1-11
+        for (let i = 0; i &lt;= 10; i++) {
+            if (i &lt;= 4) keyMap[i] = i + 1;           // Left: cols 1-5 -&gt; indices 1-5
+            else keyMap[i] = i + 1;                   // Right: cols 6-11 -&gt; indices 6-11
+        }
+
+        // Positions 11-21: row 1, cols 1-11  
+        for (let i = 0; i &lt;= 10; i++) {
+            if (i &lt;= 4) keyMap[11 + i] = 13 + i;     // Left home row: indices 13-17
+            else keyMap[11 + i] = 18 + (i - 5);      // Right home row: indices 18-23
+        }
+
+        // Positions 22-31: row 2, cols 1-10
+        for (let i = 0; i &lt;= 9; i++) {
+            if (i &lt;= 4) keyMap[22 + i] = 25 + i;     // Left bottom: indices 25-29
+            else keyMap[22 + i] = 30 + (i - 5);      // Right bottom: indices 30-35
+        }
+
+        // Position 32: left bottom outer pinky (index 24)
+        keyMap[32] = 24;
+        // Position 34: left home outer pinky (index 12)
+        keyMap[34] = 12;
+
+        // Map the 32 main keys
+        for (let i = 0; i &lt; 32; i++) {
+            if (decoded[i]) {
+                const physicalKeyIndex = keyMap[i];
+                if (physicalKeyIndex !== undefined) {
+                    flatLayout[physicalKeyIndex] = decoded[i].toLowerCase();
+                }
+            }
+        }
+
+        // Map outer pinky keys
+        if (decoded.length &gt; 32 &amp;&amp; decoded[32] !== &apos;\\&apos;) {
+            flatLayout[24] = decoded[32].toLowerCase();
+        }
+        if (decoded.length &gt; 34 &amp;&amp; decoded[34] !== &apos;^&apos;) {
+            flatLayout[12] = decoded[34].toLowerCase();
+        }
+
+        // Handle thumb key (position 33)
+        if (decoded.length &gt; 33) {
+            const thumbChar = decoded[33].toLowerCase();
+            if (/^[a-z]$/.test(thumbChar)) {
+                flatLayout[39] = thumbChar; // Right inner thumb
+            }
+        }
+
+        return flatLayout;
+    }
+
+    // Create SVG key element
+    function createKey(id, x, y, w, h, isThumb, char) {
+        const ns = &quot;http://www.w3.org/2000/svg&quot;;
+        const isHomePosition = HOME_POSITIONS.includes(id);
+        const isAssigned = char !== &apos; &apos; &amp;&amp; char !== &apos;&apos;;
+
+        const group = document.createElementNS(ns, &apos;g&apos;);
+        group.setAttribute(&apos;id&apos;, `key-group-${id}`);
+
+        let groupClass = &apos;key&apos;;
+        if (isThumb) groupClass += &apos; thumb-key&apos;;
+        if (isHomePosition) groupClass += &apos; home-position-key&apos;;
+        if (!isAssigned) groupClass += &apos; unassigned-key&apos;;
+        group.setAttribute(&apos;class&apos;, groupClass);
+
+        // Apply rotation for thumb keys
+        if (isThumb) {
+            let angle = 0;
+            if (id === 36) angle = 6;
+            if (id === 37) angle = 12;
+            if (id === 38) angle = -12;
+            if (id === 39) angle = -6;
+
+            const centerX = x + w / 2;
+            const centerY = y + h / 2;
+            group.setAttribute(&apos;transform&apos;, `rotate(${angle} ${centerX} ${centerY})`);
+        }
+
+        const rect = document.createElementNS(ns, &apos;rect&apos;);
+        rect.setAttribute(&apos;x&apos;, x);
+        rect.setAttribute(&apos;y&apos;, y);
+        rect.setAttribute(&apos;width&apos;, w);
+        rect.setAttribute(&apos;height&apos;, h);
+        rect.setAttribute(&apos;class&apos;, &apos;key-rect&apos;);
+        rect.setAttribute(&apos;rx&apos;, &apos;6&apos;);
+
+        const text = document.createElementNS(ns, &apos;text&apos;);
+        text.setAttribute(&apos;x&apos;, x + w / 2);
+        text.setAttribute(&apos;y&apos;, y + h / 2);
+        text.setAttribute(&apos;class&apos;, &apos;key-legend&apos;);
+        text.textContent = char;
+
+        group.appendChild(rect);
+        group.appendChild(text);
+
+        return group;
+    }
+
+    // Render keyboard to SVG element
+    function renderKeyboard(svgElement, layoutArray) {
+        const positions = getKeyPositions();
+
+        // Calculate viewBox
+        let maxX = 0, maxY = 0;
+        positions.forEach((pos) =&gt; {
+            maxX = Math.max(maxX, pos.x + pos.w);
+            maxY = Math.max(maxY, pos.y + pos.h);
+        });
+
+        svgElement.setAttribute(&apos;viewBox&apos;, `0 0 ${maxX + 20} ${maxY + 20}`);
+        svgElement.innerHTML = &apos;&apos;;
+
+        positions.forEach((pos, i) =&gt; {
+            const isThumb = i &gt;= 36;
+            const char = layoutArray[i] || &apos; &apos;;
+            const key = createKey(i, pos.x, pos.y, pos.w, pos.h, isThumb, char);
+            svgElement.appendChild(key);
+        });
+    }
+
+    // Initialize keyboard demo
+    function init() {
+        const containers = document.querySelectorAll(&apos;.keyboard-container&apos;);
+        if (!containers.length) return;
+
+        containers.forEach(container =&gt; {
+            const layoutString = container.dataset.layout;
+            if (!layoutString) return;
+
+            const layoutArray = parseLayoutString(layoutString);
+
+            const svg = document.createElementNS(&apos;http://www.w3.org/2000/svg&apos;, &apos;svg&apos;);
+            svg.style.maxWidth = &apos;100%&apos;;
+            svg.style.height = &apos;auto&apos;;
+
+            renderKeyboard(svg, layoutArray);
+            container.appendChild(svg);
+        });
+    }
+
+    // Run on DOM ready
+    if (document.readyState === &apos;loading&apos;) {
+        document.addEventListener(&apos;DOMContentLoaded&apos;, init);
+    } else {
+        init();
+    }
+})();
+
+&lt;/script&gt;
+
+&lt;p&gt;Almost a year ago I switched to the &lt;a href=&quot;https://www.zsa.io/voyager&quot;&gt;ZSA Voyager&lt;/a&gt;, a programmable, ergonomic split keyboard that features four thumb buttons per hand instead of the single spacebar found on traditional keyboards. After having a lot of fun optimizing &lt;a href=&quot;https://configure.zsa.io/voyager/layouts/bZ5m5/latest/0&quot;&gt;my keyboard layout&lt;/a&gt; and &lt;a href=&quot;https://github.com/timvink/dotfiles&quot;&gt;customizing shortcuts&lt;/a&gt;, I got interested in alternative alpha keyboard layouts. The &apos;&lt;abbr title=&quot;Alternative Keyboard Layouts&quot;&gt;AKL&lt;/abbr&gt;&apos; scene is still actively developing new layouts with many great new options in the last two years. I found it hard to choose and fun to compare, so in this post I&apos;ll introduce a new tool I built: &lt;a href=&quot;https://altalpha.timvink.nl&quot;&gt;altalpha.timvink.nl&lt;/a&gt;&lt;/p&gt;</description><link>https://timvink.nl/blog/introducing-alt-alpha/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Fri, 28 Nov 2025 18:00:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/introducing-alt-alpha/</guid></item><item><title>Introducing an actually helpful sudoku solver</title><author>Tim Vink</author><description>&lt;h1 id=&quot;introducing-an-actually-helpful-sudoku-solver&quot;&gt;Introducing an actually helpful sudoku solver&lt;/h1&gt;
+&lt;p&gt;I occasionally enjoy playing &lt;a href=&quot;https://en.wikipedia.org/wiki/Sudoku&quot;&gt;sudoku puzzles&lt;/a&gt;. I particularly like the harder ones that pose a real challenge. Play them and you will get stuck inevitable. I often wonder if I missed something obvious, or if I need to apply a more advanced strategy to solve this puzzle. So I wrote a sudoku solver that gives me the easiest possible strategy required to make progress. This blog has an interactive demo of the solver and reflects on how I wrote it.&lt;/p&gt;</description><link>https://timvink.nl/blog/introducing-sudoku-solver/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Fri, 21 Mar 2025 22:00:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/introducing-sudoku-solver/</guid></item><item><title>Lessons learned after hitting 1M downloads/month</title><author>Tim Vink</author><description>&lt;h1 id=&quot;lessons-learned-after-hitting-1m-downloadsmonth&quot;&gt;Lessons learned after hitting 1M downloads/month&lt;/h1&gt;
+&lt;p&gt;I hit that magic 1 million downloads/month milestone for one of the first open source projects I built: &lt;a href=&quot;https://github.com/timvink/mkdocs-git-revision-date-localized-plugin&quot;&gt;mkdocs-git-revision-date-localized-plugin&lt;/a&gt;. This post reflects on what I’ve learned maintaining that package since the first release end of 2019.&lt;/p&gt;
+&lt;p&gt;&lt;a class=&quot;glightbox&quot; data-type=&quot;image&quot; href=&quot;https://timvink.nl/assets/images/1Mmonth.svg&quot;&gt;&lt;img alt=&quot;1M downloads/month&quot; src=&quot;https://timvink.nl/assets/images/1Mmonth.svg&quot; /&gt;&lt;/a&gt;&lt;/p&gt;</description><link>https://timvink.nl/blog/hitting-1m-downloads/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Mon, 10 Mar 2025 22:00:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/hitting-1m-downloads/</guid></item><item><title>Benchmarking scikit-learn across python versions using uv</title><author>Tim Vink</author><description>&lt;h1 id=&quot;benchmarking-scikit-learn-across-python-versions-using-uv&quot;&gt;Benchmarking scikit-learn across python versions using &lt;code&gt;uv&lt;/code&gt;&lt;/h1&gt;
+&lt;p&gt;When python 3.11 came out 2 years ago (24 October 2022) it promised to be 10-60% faster than python 3.10, and 1.25x faster on the standard benchmark suite (see the &lt;a href=&quot;https://docs.python.org/3/whatsnew/3.11.html&quot;&gt;what&apos;s new in 3.11&lt;/a&gt;). I&apos;ve always wondered how that translates to training machine learning models in python, but I couldn&apos;t be bothered to write a benchmark. That is, until &lt;a href=&quot;https://astral.sh/&quot;&gt;astral&lt;/a&gt; released &lt;a href=&quot;https://github.com/astral-sh/uv/releases/tag/0.4.0&quot;&gt;uv 0.4.0&lt;/a&gt; which introduces &lt;a href=&quot;https://astral.sh/blog/uv-unified-python-packaging&quot;&gt;&quot;&lt;em&gt;a new, unified toolchain that takes the complexity out of Python development&lt;/em&gt;&quot;&lt;/a&gt;.&lt;/p&gt;</description><link>https://timvink.nl/blog/benchmarking-sklearn-python/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Sun, 22 Sep 2024 22:00:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/benchmarking-sklearn-python/</guid></item><item><title>Thoughts on Constrained Intelligence</title><author>Tim Vink</author><description>&lt;h1 id=&quot;thoughts-on-constrained-intelligence&quot;&gt;Thoughts on Constrained Intelligence&lt;/h1&gt;
+&lt;p&gt;In my career I&apos;ve focused mostly on applying what is now called &apos;traditional machine learning&apos;: regression, classification, time series, anomaly detection and clustering algorithms. You could frame machine learning as applying an algorithmic &apos;constrained intelligence&apos; to a specific business problem. The challenge has always been to &apos;unconstrain the intelligence&apos; (f.e. by tuning hyperparameters) and to further specify the business problem (proper target definition, clean data, proper cross validation schemes). The advent of large language models is starting to flip the equation; from &apos;unconstraining&apos; intelligence to &apos;constraining&apos; it instead.&lt;/p&gt;</description><link>https://timvink.nl/blog/constrained-intelligence/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Mon, 12 Feb 2024 09:00:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/constrained-intelligence/</guid></item><item><title>Inserting interactive scikit-learn diagrams into mkdocs</title><author>Tim Vink</author><category>today-I-learned</category><description>&lt;h1 id=&quot;inserting-interactive-scikit-learn-diagrams-into-mkdocs&quot;&gt;Inserting interactive scikit-learn diagrams into mkdocs&lt;/h1&gt;
+&lt;p&gt;&lt;code&gt;scikit-learn&lt;/code&gt; has this nice feature where you can &lt;a href=&quot;https://scikit-learn.org/stable/auto_examples/miscellaneous/plot_pipeline_display.html&quot;&gt;display an interactive visualization of a pipeline&lt;/a&gt;. 
+This post shows how to insert interactive diagrams into your mkdocs documentation, which is great for documenting your machine learning projects.&lt;/p&gt;</description><link>https://timvink.nl/blog/sklearn-visualizations-in-mkdocs/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Sat, 14 Oct 2023 08:00:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/sklearn-visualizations-in-mkdocs/</guid></item><item><title>Speeding up databricks SQL queries</title><author>Tim Vink</author><description>&lt;h1 id=&quot;speeding-up-databricks-sql-queries&quot;&gt;Speeding up databricks SQL queries&lt;/h1&gt;
+&lt;p&gt;Retrieving data from a datawarehouse is a common operation for any data scientist. In August 2021 databricks released a blog post describing &lt;a href=&quot;https://www.databricks.com/blog/2021/08/11/how-we-achieved-high-bandwidth-connectivity-with-bi-tools.html&quot;&gt;how [Databricks] achieved high-bandwidth connectivity with BI-tools&lt;/a&gt;. In it, they introduced &lt;em&gt;cloud fetch,&lt;/em&gt; promising a 12x experimental speedup on a dataset with 4M rows and 20 columns, achieved mainly by doing downloads in parallel. When I read this I immediately dove head-first into the rabbit hole, hoping to reduce the time from running a SQL query to having it inside a &lt;code&gt;pandas&lt;/code&gt; dataframe. This blogpost details the journey on how I achieved a significant speedup for our databricks queries.&lt;/p&gt;</description><link>https://timvink.nl/blog/databricks-query-speed/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Mon, 19 Dec 2022 08:00:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/databricks-query-speed/</guid></item><item><title>Is XGBoost really all we need?</title><author>Tim Vink</author><description>&lt;h1 id=&quot;is-xgboost-really-all-we-need&quot;&gt;Is XGBoost really all we need?&lt;/h1&gt;
+&lt;p&gt;If you have experience building machine learning models on tabular data you will have experienced that gradient boosting based algorithms like &lt;a href=&quot;https://catboost.ai/&quot;&gt;catboost&lt;/a&gt;, &lt;a href=&quot;https://lightgbm.readthedocs.io/&quot;&gt;lightgbm&lt;/a&gt; and &lt;a href=&quot;https://xgboost.readthedocs.io/&quot;&gt;xgboost&lt;/a&gt; are almost always superior.&lt;/p&gt;
+&lt;p&gt;It&apos;s not for nothing Bojan Tunguz (a quadruple kaggle grandmaster employed by Nvidia) states:&lt;/p&gt;
+&lt;blockquote class=&quot;twitter-tweet&quot;&gt;&lt;p lang=&quot;en&quot; dir=&quot;ltr&quot;&gt;XGBoost Is All You Need&lt;br&gt;&lt;br&gt;Deep Neural Networks and Tabular Data: A Survey&lt;a href=&quot;https://t.co/Z2KsHP3fvp&quot;&gt;https://t.co/Z2KsHP3fvp&lt;/a&gt; &lt;a href=&quot;https://t.co/uh5NLS1fVP&quot;&gt;pic.twitter.com/uh5NLS1fVP&lt;/a&gt;&lt;/p&gt;&amp;mdash; Bojan Tunguz (@tunguz) &lt;a href=&quot;https://twitter.com/tunguz/status/1509197350576672769?ref_src=twsrc%5Etfw&quot;&gt;March 30, 2022&lt;/a&gt;&lt;/blockquote&gt;
+&lt;script async src=&quot;https://platform.twitter.com/widgets.js&quot; charset=&quot;utf-8&quot;&gt;&lt;/script&gt;
+
+&lt;p&gt;... but aren&apos;t we all fooling ourselves?&lt;/p&gt;</description><link>https://timvink.nl/blog/is-xgboost-all-we-need/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Mon, 19 Sep 2022 08:00:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/is-xgboost-all-we-need/</guid></item><item><title>Adjusting the bootstrap in Random Forest</title><author>Tim Vink</author><description>&lt;h1 id=&quot;adjusting-the-bootstrap-in-random-forest&quot;&gt;Adjusting the bootstrap in Random Forest&lt;/h1&gt;
+&lt;p&gt;The RandomForest algorithm was introduced by Breiman back in 2001 (&lt;a href=&quot;https://www.stat.berkeley.edu/~breiman/randomforest2001.pdf&quot;&gt;paper&lt;/a&gt;). In 2022 it is still a commonly used algorithm by many data scientists. The only difference is that the current scikit-learn implementation combines classifiers by averaging their probabilistic prediction, instead of letting each classifier vote for a single class (&lt;a href=&quot;https://scikit-learn.org/stable/modules/ensemble.html#random-forests&quot;&gt;source&lt;/a&gt;).&lt;/p&gt;</description><link>https://timvink.nl/blog/post-balanced-trees/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Wed, 15 Jun 2022 08:00:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/post-balanced-trees/</guid></item><item><title>Reproducible Reports with MkDocs</title><author>Tim Vink</author><description>&lt;h1 id=&quot;reproducible-reports-with-mkdocs&quot;&gt;Reproducible Reports with MkDocs&lt;/h1&gt;
+&lt;p&gt;In the post &lt;a href=&quot;https://timvink.nl/mkdocs-for-tech-doc/&quot;&gt;Using MkDocs for technical reporting&lt;/a&gt; I explained how MkDocs works and why it&apos;s a good choice for writing technical reports.&lt;/p&gt;
+&lt;p&gt;In this post I&apos;ll explain how to work with different MkDocs plugins to make your documentation more reproducible. I find the topic exciting as the combination of these plugins is especially powerful. That&apos;s also why I wrote multiple MkDocs plugins and contributed to many more to make the workflow even smoother.&lt;/p&gt;</description><link>https://timvink.nl/blog/reproducible-reports-with-mkdocs/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Wed, 19 Jan 2022 13:00:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/reproducible-reports-with-mkdocs/</guid></item><item><title>Introducing Skorecard for building better logistic regression models</title><author>Tim Vink</author><description>&lt;h1 id=&quot;introducing-skorecard-for-building-better-logistic-regression-models&quot;&gt;Introducing Skorecard for building better logistic regression models&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/ing-bank/skorecard&quot;&gt;&lt;code&gt;skorecard&lt;/code&gt;&lt;/a&gt; is an open source python package that provides scikit-learn compatible tools for bucketing categorical and numerical features and building traditional credit risk acceptance models (scorecards) on top of them. These tools have applications outside of the context of scorecards and this blogpost will show you how to use them to potentially improve your own machine learning models.&lt;/p&gt;</description><link>https://timvink.nl/blog/introducing-skorecard/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Fri, 24 Dec 2021 13:00:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/introducing-skorecard/</guid></item><item><title>Using MkDocs for technical reporting</title><author>Tim Vink</author><description>&lt;h1 id=&quot;using-mkdocs-for-technical-reporting&quot;&gt;Using MkDocs for technical reporting&lt;/h1&gt;
+&lt;p&gt;In this post I will explain why &lt;a href=&quot;https://www.mkdocs.org/&quot;&gt;MkDocs&lt;/a&gt; is well suited for writing technical reports on machine learning models and introduce relevant parts of the MkDocs ecosystem.&lt;/p&gt;</description><link>https://timvink.nl/blog/mkdocs-for-tech-doc/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Tue, 15 Sep 2020 07:00:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/mkdocs-for-tech-doc/</guid></item><item><title>Using streamlit to set the threshold for a classifier</title><author>Tim Vink</author><description>&lt;h1 id=&quot;using-streamlit-to-set-the-threshold-for-a-classifier&quot;&gt;Using streamlit to set the threshold for a classifier&lt;/h1&gt;
+&lt;p&gt;In this post I will demonstrate how to use &lt;a href=&quot;https://docs.streamlit.io/en/stable/index.html&quot;&gt;streamlit&lt;/a&gt; to build an app that can help interactively set the threshold for your machine learning classifier. See also the &lt;a href=&quot;https://github.com/timvink/demo_streamlit_threshold_classifier&quot;&gt;code&lt;/a&gt; and the &lt;a href=&quot;https://share.streamlit.io/timvink/demo_streamlit_threshold_classifier/app.py&quot;&gt;live demo app&lt;/a&gt;.&lt;/p&gt;</description><link>https://timvink.nl/blog/streamlit-threshold-app/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Fri, 17 Jul 2020 07:00:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/streamlit-threshold-app/</guid></item><item><title>From Central Limit Theorem to Bayes&apos;s Theorem via Linear Regression</title><author>Tim Vink</author><description>&lt;h1 id=&quot;from-central-limit-theorem-to-bayess-theorem-via-linear-regression&quot;&gt;From Central Limit Theorem to Bayes&apos;s Theorem via Linear Regression&lt;/h1&gt;
+&lt;p&gt;Take any statistics course and you&apos;ll have heard about the central limit theorem. And you might have read about Bayes&apos; theorem offering a different, more probabilistic method. In this long post I&apos;ll show how they are related, explaining concepts such as linear regression along the way. I&apos;ll use math, history, code, examples and plots to show you why both theorems are still very relevant for modern data scientists. &lt;/p&gt;</description><link>https://timvink.nl/blog/central-limit-theorem/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Thu, 16 May 2019 07:00:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/central-limit-theorem/</guid></item><item><title>Quickly finding closest coordinates using K-D-Trees</title><author>Tim Vink</author><description>&lt;h1 id=&quot;quickly-finding-closest-coordinates-using-k-d-trees&quot;&gt;Quickly finding closest coordinates using K-D-Trees&lt;/h1&gt;
+&lt;p&gt;This post will demonstrate how to quickly find for a given coordinate (latitude and longitude), the closest coordinate out of a list of other coordinates using K-D-Trees and the Euclidean distance.&lt;/p&gt;</description><link>https://timvink.nl/blog/closest-coordinates/</link><source url="https://timvink.nl/feed_rss_created.xml">~/timvink/</source><pubDate>Mon, 18 Feb 2019 00:00:00 +0000</pubDate><guid isPermaLink="true">https://timvink.nl/blog/closest-coordinates/</guid></item></channel></rss>

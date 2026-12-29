@@ -1,0 +1,166 @@
+/* Hand-written pages (overrides/site.html): home and about. Blog posts use the Zensical theme.
+   Colors and the header: shared.css. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 17px/1.6 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip; /* the hero canvas spans 100vw, which includes the scrollbar */
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+main, .site-footer {
+  max-width: var(--width);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.icon { width: 1.1em; height: 1.1em; fill: currentColor; vertical-align: -0.15em; }
+
+/* Footer */
+
+.site-footer {
+  margin-top: 5rem;
+  padding-top: 1.5rem;
+  padding-bottom: 2rem;
+  border-top: 1px solid var(--line);
+  color: var(--fg-muted);
+  font-size: 0.8rem;
+}
+.site-footer a { color: inherit; text-decoration: underline; }
+.site-footer .rss-link { display: inline-flex; align-items: center; gap: 0.3rem; }
+
+/* Sections */
+
+section { margin-top: 4.5rem; }
+h1, h2, h3 { line-height: 1.2; font-weight: 600; letter-spacing: -0.01em; }
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.25rem;
+}
+.section-title h2 { margin: 0; font-size: 1.05rem; font-family: var(--mono); font-weight: 500; }
+.section-title a { font-size: 0.9rem; }
+.lead { font-size: 1.15rem; color: var(--fg-muted); max-width: 40rem; }
+
+/* Home: hero with the particle field (assets/site/hero.js) */
+
+.hero {
+  position: relative;
+  margin-top: -4rem;
+  padding: 9rem 0 4rem;
+}
+.hero canvas {
+  position: absolute;
+  inset: 0 calc(50% - 50vw);
+  width: 100vw;
+  height: 100%;
+  z-index: -1;
+  mask-image: linear-gradient(to bottom, black 60%, transparent);
+}
+.hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin: 0 0 1rem; }
+.hero .lead { font-size: 1.25rem; }
+.profiles { display: flex; gap: 1.25rem; margin-top: 2rem; font-size: 1.4rem; }
+.profiles a { color: var(--fg-muted); }
+.profiles a:hover { color: var(--fg); }
+
+/* Home: post list (scripts/post_list.py) */
+
+.posts { list-style: none; padding: 0; margin: 0; }
+.posts li { padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.posts li:last-child { border-bottom: 0; }
+.posts time { font-family: var(--mono); font-size: 0.8rem; color: var(--fg-muted); }
+.posts h3 { margin: 0.2rem 0 0.3rem; font-size: 1.15rem; }
+.posts h3 a { color: var(--fg); }
+.posts p { margin: 0; color: var(--fg-muted); font-size: 0.95rem; }
+
+/* Cards: projects and work */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: 1rem;
+}
+.card {
+  display: block;
+  padding: 1.1rem 1.2rem;
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  color: var(--fg);
+  transition: border-color 150ms, transform 150ms;
+}
+a.card:hover { border-color: var(--accent); text-decoration: none; transform: translateY(-2px); }
+.card h3 { margin: 0 0 0.35rem; font-size: 1rem; font-family: var(--mono); font-weight: 500; }
+.card p { margin: 0; color: var(--fg-muted); font-size: 0.9rem; }
+.card img { display: block; margin-top: 0.75rem; height: 20px; }
+.card .tag {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+/* About */
+
+.about-intro {
+  display: grid;
+  grid-template-columns: 1fr 15rem;
+  gap: 3rem;
+  align-items: center;
+  margin-top: 3rem;
+}
+.about-intro img { width: 100%; border-radius: 50%; }
+.about-intro h1 { font-size: clamp(2rem, 5vw, 2.8rem); margin: 0 0 1rem; }
+@media (max-width: 40rem) {
+  .about-intro { grid-template-columns: 1fr; }
+  .about-intro img { width: 11rem; order: -1; }
+}
+
+/* Newsletter form (overrides/partials/newsletter-form.html), styled for these pages */
+
+.subscribe-box {
+  padding: 1.25rem;
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+}
+.subscribe-form-row { display: flex; align-items: center; gap: 0.6rem; }
+.subscribe-icon { line-height: 0; color: var(--accent); }
+.subscribe-email {
+  flex: 1;
+  min-width: 0;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 0.4rem;
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+  font-size: 0.95rem;
+}
+.subscribe-email:focus { outline: none; border-color: var(--accent); }
+.subscribe-button {
+  padding: 0.55rem 1.1rem;
+  border: 0;
+  border-radius: 0.4rem;
+  background: var(--accent);
+  color: var(--bg);
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.subscribe-note { margin: 0.7rem 0 0; font-size: 0.78rem; color: var(--fg-muted); }
+.subscribe-hp { position: absolute; left: -5000px; width: 1px; height: 1px; overflow: hidden; }
