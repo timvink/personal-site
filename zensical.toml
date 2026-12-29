@@ -12,6 +12,7 @@ nav = [
 ]
 
 extra_css = [
+  "assets/site/shared.css",
   "assets/stylesheets/extra.css",
   "assets/stylesheets/keyboard-demo.css",
 ]
@@ -26,36 +27,18 @@ extra_javascript = [
 
 [project.theme]
 custom_dir = "overrides"
-favicon = "assets/images/favicon.svg"
 features = ["navigation.tabs"]
+favicon = "assets/images/favicon.svg"
 
 [project.theme.icon]
 logo = "material/bird"
 
-# Follows the system's light or dark mode until the reader picks one. The colors are custom
-# (assets/stylesheets/extra.css), shared with the home and about pages (assets/site/site.css).
-[[project.theme.palette]]
-media = "(prefers-color-scheme)"
+# The colors are custom (assets/stylesheets/extra.css), shared with the home and about pages
+# (assets/site/shared.css). There is no toggle: overrides/partials/header.html picks light or
+# dark from the system setting.
+[project.theme.palette]
 primary = "custom"
 accent = "custom"
-toggle.icon = "material/brightness-auto"
-toggle.name = "Switch to light mode"
-
-[[project.theme.palette]]
-media = "(prefers-color-scheme: light)"
-scheme = "default"
-primary = "custom"
-accent = "custom"
-toggle.icon = "material/brightness-7"
-toggle.name = "Switch to dark mode"
-
-[[project.theme.palette]]
-media = "(prefers-color-scheme: dark)"
-scheme = "slate"
-primary = "custom"
-accent = "custom"
-toggle.icon = "material/brightness-4"
-toggle.name = "Switch to system preference"
 
 [project.extra]
 generator = false

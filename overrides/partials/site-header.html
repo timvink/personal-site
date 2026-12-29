@@ -1,0 +1,13 @@
+{#- The header of every page (the theme's JavaScript needs data-md-component="header"): the home and about pages (site.html) and the blog (partials/header.html).
+    Styled by assets/site/shared.css in px, as the theme's rem is larger than the plain pages'. -#}
+<header class="site-header"{% if search %} data-md-component="header"{% endif %}>
+  <a class="site-name" href="/">~/timvink/</a>
+  <nav>
+    {%- if search %}
+      {% include "partials/search.html" %}
+      <label class="site-search-icon" for="__search" aria-label="{{ lang.t('search') }}">{% include ".icons/material/magnify.svg" %}</label>
+    {%- endif %}
+    <a href="/blog/"{% if page.url[:5] == "blog/" %} aria-current="page"{% endif %}>Blog</a>
+    <a href="/about/"{% if page.url == "about/" %} aria-current="page"{% endif %}>About</a>
+  </nav>
+</header>

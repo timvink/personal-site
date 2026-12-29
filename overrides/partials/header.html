@@ -1,0 +1,5 @@
+{#- The blog uses the same header as the home and about pages, plus search. There is no
+    light/dark toggle: the colors follow the system setting. -#}
+<script>{const dark = matchMedia("(prefers-color-scheme: dark)"), apply = () => document.body.setAttribute("data-md-color-scheme", dark.matches ? "slate" : "default"); apply(); dark.addEventListener("change", apply)}</script>
+{% set search = true %}
+{% include "partials/site-header.html" %}

@@ -1,28 +1,5 @@
-/* Hand-written pages (overrides/site.html): home and about. Blog posts use the Zensical theme. */
-
-:root {
-  /* Warm paper and ink, with an ember accent. Keep in step with assets/stylesheets/extra.css. */
-  --bg: #101114;
-  --bg-raised: #17181c;
-  --fg: #ecebe6;
-  --fg-muted: #9a978f;
-  --line: #26272c;
-  --accent: #ff9466;
-  --mono: ui-monospace, "JetBrains Mono", SFMono-Regular, Menlo, monospace;
-  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --width: 62rem;
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    --bg: #f8f6f1;
-    --bg-raised: #fffdf8;
-    --fg: #1b1a17;
-    --fg-muted: #6b675e;
-    --line: #e5e1d8;
-    --accent: #c2410c;
-  }
-}
+/* Hand-written pages (overrides/site.html): home and about. Blog posts use the Zensical theme.
+   Colors and the header: shared.css. */
 
 * { box-sizing: border-box; }
 
@@ -38,7 +15,7 @@ body {
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-main, .site-header, .site-footer {
+main, .site-footer {
   max-width: var(--width);
   margin: 0 auto;
   padding: 0 1.5rem;
@@ -46,20 +23,7 @@ main, .site-header, .site-footer {
 
 .icon { width: 1.1em; height: 1.1em; fill: currentColor; vertical-align: -0.15em; }
 
-/* Header and footer */
-
-.site-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  height: 4rem;
-  position: relative;
-  z-index: 2;
-}
-.site-name { font-family: var(--mono); color: var(--fg); font-size: 0.95rem; }
-.site-header nav { display: flex; gap: 1.5rem; font-size: 0.95rem; }
-.site-header nav a { color: var(--fg-muted); }
-.site-header nav a:hover, .site-header nav a[aria-current] { color: var(--fg); text-decoration: none; }
+/* Footer */
 
 .site-footer {
   margin-top: 5rem;
