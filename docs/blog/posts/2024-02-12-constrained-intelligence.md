@@ -31,7 +31,7 @@ You would think that making LLMs more stupid (constraining intelligence) is a si
 
 A funny example where an LLM failed to be just a helpful chatbot and started giving away cars:
 
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">I just bought a 2024 Chevy Tahoe for $1. <a href="[https://t.co/aq4wDitvQW](https://t.co/aq4wDitvQW)">[pic.twitter.com/aq4wDitvQW](http://pic.twitter.com/aq4wDitvQW)</a></p>— Chris Bakke (@ChrisJBakke) <a href="[https://twitter.com/ChrisJBakke/status/1736533308849443121?ref_src=twsrc^tfw](https://twitter.com/ChrisJBakke/status/1736533308849443121?ref_src=twsrc%5Etfw)">December 17, 2023</a></blockquote> <script async src="[https://platform.twitter.com/widgets.js](https://platform.twitter.com/widgets.js)" charset="utf-8"></script>
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">I just bought a 2024 Chevy Tahoe for $1. <a href="https://t.co/aq4wDitvQW">pic.twitter.com/aq4wDitvQW</a></p>— Chris Bakke (@ChrisJBakke) <a href="https://twitter.com/ChrisJBakke/status/1736533308849443121?ref_src=twsrc%5Etfw">December 17, 2023</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 All this goes to show that constraining these 'intelligent' generic large language models is *challenging*. Just like reducing the constraints of the limited intelligence of traditional machine-learning models is very challenging. Can we learn something from both approaches; is there something in the middle?
 
@@ -45,5 +45,5 @@ The breakthrough with LLMs was based on the scale of the data used. Trained on g
 
 So an LLM is just a specific type of generic model for text. And perhaps we can't properly constrain them because they are not intelligent at all. Perhaps *compression is all there is*:
 
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Based on our latest study: <a href="[https://t.co/yltTHPcPVW](https://t.co/yltTHPcPVW)">[https://t.co/yltTHPcPVW](https://t.co/yltTHPcPVW)</a>, compression seems to be all there is in current AI systems, including GPT-4. The remaining question is: Can compression alone lead to general intelligence or even consciousness? My bet is a clear NO.</p>— Yi Ma (@YiMaTweets) <a href="[https://twitter.com/YiMaTweets/status/1727544356620652984?ref_src=twsrc^tfw](https://twitter.com/YiMaTweets/status/1727544356620652984?ref_src=twsrc%5Etfw)">November 23, 2023</a></blockquote> <script async src="[https://platform.twitter.com/widgets.js](https://platform.twitter.com/widgets.js)" charset="utf-8"></script>
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Based on our latest study: <a href="https://t.co/yltTHPcPVW">https://t.co/yltTHPcPVW</a>, compression seems to be all there is in current AI systems, including GPT-4. The remaining question is: Can compression alone lead to general intelligence or even consciousness? My bet is a clear NO.</p>— Yi Ma (@YiMaTweets) <a href="https://twitter.com/YiMaTweets/status/1727544356620652984?ref_src=twsrc%5Etfw">November 23, 2023</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 

@@ -17,10 +17,10 @@ description: Tim Vink writes about machine learning, AI and the tools he builds.
 </section>
 
 <section>
-  <div class="section-title"><h2>Recent writing</h2><a href="/blog/">All posts →</a></div>
-  <ol class="posts" data-count="6">
-    <li><a href="/blog/">Read the blog</a></li>
-  </ol>
+  <div class="section-title"><h2>Writing</h2><a href="/blog/">All posts →</a></div>
+
+--8<-- "overrides/partials/post-list.html"
+
 </section>
 
 <section>
@@ -71,4 +71,3 @@ description: Tim Vink writes about machine learning, AI and the tools he builds.
 </section>
 
 <script type="module" src="/assets/site/hero.js"></script>
-<script type="module" src="/assets/site/posts.js"></script>

@@ -107,7 +107,7 @@ h1, h2, h3 { line-height: 1.2; font-weight: 600; letter-spacing: -0.01em; }
 .profiles a { color: var(--fg-muted); }
 .profiles a:hover { color: var(--fg); }
 
-/* Home: recent posts (assets/site/posts.js) */
+/* Home: post list (scripts/post_list.py) */
 
 .posts { list-style: none; padding: 0; margin: 0; }
 .posts li { padding: 1rem 0; border-bottom: 1px solid var(--line); }

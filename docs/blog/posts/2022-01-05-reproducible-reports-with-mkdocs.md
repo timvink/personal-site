@@ -1,4 +1,5 @@
 ---
+slug: reproducible-reports-with-mkdocs
 date: 2022-01-19 13:00:00
 authors:
   - timvink

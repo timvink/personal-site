@@ -137,8 +137,9 @@ venv.bak/
 # Rope project settings
 .ropeproject
 
-# mkdocs documentation
+# Zensical output, and the homepage post list scripts/post_list.py writes
 /site
+/overrides/partials/post-list.html
 
 # mypy
 .mypy_cache/

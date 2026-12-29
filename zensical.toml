@@ -89,7 +89,8 @@ md_in_html = {}
 "pymdownx.highlight" = { anchor_linenums = true, line_spans = "__span", pygments_lang_class = true }
 "pymdownx.inlinehilite" = {}
 "pymdownx.keys" = {}
-"pymdownx.snippets" = {}
+# check_paths: fail the build when an included file, such as the generated post list, is missing.
+"pymdownx.snippets" = { check_paths = true }
 "pymdownx.tabbed" = { alternate_style = true }
 "pymdownx.superfences" = { custom_fences = [
   { name = "vegalite", class = "vegalite", format = "pymdownx.superfences.fence_code_format" },
