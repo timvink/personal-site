@@ -1,6 +1,9 @@
 ---
 template: site.html
-title: Tim Vink
+title: TimVink.nl
+social:
+  cards_layout_options:
+    title: Personal website Tim Vink
 description: Tim Vink writes about machine learning, AI and the tools he builds.
 ---
 

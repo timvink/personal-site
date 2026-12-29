@@ -15,10 +15,20 @@ ROOT = Path(__file__).parent.parent
 POSTS = ROOT / "docs" / "blog" / "posts"
 OUT = ROOT / "overrides" / "partials" / "post-list.html"
 FRONT_MATTER = re.compile(r"^---\n(.*?)\n---\n(.*)", re.S)
-MARKDOWN = [(re.compile(r"!?\[([^\]]*)\]\([^)]*\)"), r"\1"), (re.compile(r"[*_`]"), "")]
+HTML_BLOCK = re.compile(r"<(script|style)\b.*?</\1>|<[^>]+>", re.S)
+# Links and images become their text, allowing one level of brackets inside: [how [Databricks] works](...).
+MARKDOWN = [(re.compile(r"!?\[((?:[^\[\]]|\[[^\]]*\])*)\]\([^)]*\)"), r"\1"), (re.compile(r"[*_`]"), "")]
+
+
+def plain(text: str) -> str:
+    for pattern, repl in MARKDOWN:
+        text = pattern.sub(repl, text)
+    return " ".join(text.split())
 
 
 def as_date(value) -> date:
+    if isinstance(value, dict):  # date: {created: ..., updated: ...}
+        value = value["created"]
     if isinstance(value, datetime):
         return value.date()
     if isinstance(value, date):
@@ -28,19 +38,17 @@ def as_date(value) -> date:
 
 def summary(body: str, limit: int = 200) -> str:
     """The first paragraph after the title, as plain text."""
-    for block in re.split(r"\n\s*\n", body):
+    for block in re.split(r"\n\s*\n", HTML_BLOCK.sub("", body)):
         block = block.strip()
-        if block and not block.startswith(("#", "<", "!", "-", ">", "```")):
-            for pattern, repl in MARKDOWN:
-                block = pattern.sub(repl, block)
-            text = " ".join(block.split())
+        if block and not block.startswith(("#", "!", "-", "*", ">", "```", "|")):
+            text = plain(block)
             return text if len(text) <= limit else text[:limit].rsplit(" ", 1)[0] + "…"
     return ""
 
 
 def posts() -> list[dict]:
     found = []
-    for path in POSTS.glob("*.md"):
+    for path in POSTS.rglob("*.md"):
         meta, body = FRONT_MATTER.match(path.read_text()).groups()
         meta = yaml.safe_load(meta)
         if meta.get("draft"):
@@ -48,7 +56,7 @@ def posts() -> list[dict]:
         if "slug" not in meta:
             # Without one, the URL follows the title and changes when the title does.
             raise SystemExit(f"{path.name}: set a slug in the front matter")
-        title = re.search(r"^# (.+)$", body, re.M).group(1).strip()
+        title = plain(re.search(r"^# (.+)$", body, re.M).group(1))
         found.append({"date": as_date(meta["date"]), "url": f"/blog/{meta['slug']}/", "title": title, "summary": summary(body)})
     return sorted(found, key=lambda post: post["date"], reverse=True)
 
